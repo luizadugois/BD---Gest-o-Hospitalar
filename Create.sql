@@ -1,3 +1,20 @@
+DROP TABLE IF EXISTS Requisicao        CASCADE;
+DROP TABLE IF EXISTS Prescricao        CASCADE;
+DROP TABLE IF EXISTS Internacoes       CASCADE;
+DROP TABLE IF EXISTS Consultas         CASCADE;
+DROP TABLE IF EXISTS Agendamentos      CASCADE;
+DROP TABLE IF EXISTS Leitos            CASCADE;
+DROP TABLE IF EXISTS Exames            CASCADE;
+DROP TABLE IF EXISTS Medicamentos      CASCADE;
+DROP TABLE IF EXISTS EntradasProntuario CASCADE;
+DROP TABLE IF EXISTS Medicos           CASCADE;
+DROP TABLE IF EXISTS Enfermeiros       CASCADE;
+DROP TABLE IF EXISTS ProfissionaisSaude CASCADE;
+DROP TABLE IF EXISTS Especialidades    CASCADE;
+DROP TABLE IF EXISTS Departamentos     CASCADE;
+DROP TABLE IF EXISTS Pacientes         CASCADE;
+DROP TABLE IF EXISTS Convenios         CASCADE;
+
 CREATE TABLE Convenios (
     CodConvenio    INTEGER      PRIMARY KEY,
     NomeConvenio   VARCHAR(80)  NOT NULL,
